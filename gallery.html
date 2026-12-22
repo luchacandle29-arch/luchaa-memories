@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naše uspomene | Luchaa Memories</title>
+
+    <link rel="stylesheet" href="gallery.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="gallery-page">
+
+    <header class="topbar">
+
+        <div class="brand">LUCHAA MEMORIES</div>
+
+        <button id="logoutButton" class="outline-button">
+            Odjavi se
+        </button>
+
+    </header>
+
+    <main class="gallery-container">
+
+        <section class="album-header">
+
+            <p class="eyebrow">NAŠA LJUBAVNA PRIČA</p>
+
+            <h1 id="coupleName">Naše uspomene</h1>
+
+            <p id="weddingDate"></p>
+
+            <div class="heart">♡</div>
+
+            <p class="subtitle">
+                Najljepši trenuci, kroz oči naših najdražih.
+            </p>
+
+            <select id="albumSelect" hidden></select>
+
+        </section>
+
+        <section class="statistics">
+
+            <div class="stat-card">
+                <strong id="totalCount">0</strong>
+                <span>Uspomena</span>
+            </div>
+
+            <div class="stat-card">
+                <strong id="photoCount">0</strong>
+                <span>Fotografija</span>
+            </div>
+
+            <div class="stat-card">
+                <strong id="videoCount">0</strong>
+                <span>Snimaka</span>
+            </div>
+
+        </section>
+
+        <section class="gallery-section">
+
+            <div class="section-heading">
+
+                <h2>Naše uspomene</h2>
+
+                <button id="refreshButton" class="outline-button">
+                    Osvježi galeriju
+                </button>
+
+            </div>
+
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">
+                    Sve
+                </button>
+
+                <button class="filter" data-filter="image">
+                    Fotografije
+                </button>
+
+                <button class="filter" data-filter="video">
+                    Snimci
+                </button>
+
+            </div>
+
+            <p id="galleryStatus" role="status"></p>
+
+            <div id="galleryGrid" class="gallery-grid"></div>
+
+        </section>
+
+    </main>
+
+    <dialog id="lightbox" class="lightbox">
+
+        <button id="closeLightbox" class="close-button"
+                aria-label="Zatvori pregled">
+            ×
+        </button>
+
+        <div id="lightboxContent"></div>
+
+        <p id="lightboxInfo"></p>
+
+        <button id="lightboxDownload" class="outline-button">
+            Preuzmi uspomenu ↓
+        </button>
+
+    </dialog>
+
+    <footer>
+        <p>POWERED BY LUCHAA</p>
+        <span>Stvoreno s ljubavlju, za uspomene koje traju.</span>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="supabase.js" defer></script>
+    <script src="gallery.js" defer></script>
+
+</body>
+</html>

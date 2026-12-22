@@ -1,0 +1,451 @@
+
+:root {
+    --background: #f3f0eb;
+    --surface: #fdfaf6;
+    --primary: #806c55;
+    --gold: #ad9477;
+    --text: #665b50;
+    --muted: #a39789;
+    --border: #e2d8ca;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 12px 0;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.brand {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.heart {
+    font-family: Georgia, serif;
+    color: var(--gold);
+    font-size: 38px;
+    margin: 16px 0;
+}
+
+.subtitle {
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.gold-line {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 42px 35px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(80, 60, 40, 0.05);
+}
+
+.login-card h1 {
+    font-size: 43px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 20px 0 9px;
+    font-size: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: transparent;
+    color: var(--text);
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: var(--gold);
+}
+
+input::placeholder {
+    color: var(--muted);
+}
+
+#loginButton {
+    width: 100%;
+    margin-top: 25px;
+    padding: 17px;
+    border: none;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+}
+
+#loginButton:hover {
+    background: #6d5a45;
+}
+
+#loginStatus {
+    color: #a35e4b;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.privacy-note {
+    font-size: 10px;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-top: 25px;
+}
+
+.topbar {
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+.outline-button {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--primary);
+    padding: 11px 16px;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+.outline-button:hover {
+    background: #e9e0d4;
+}
+
+.gallery-container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.album-header {
+    padding: 55px 10px 35px;
+    text-align: center;
+}
+
+#weddingDate {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+#albumSelect {
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 0 auto 45px;
+    max-width: 800px;
+}
+
+.stat-card {
+    padding: 22px 8px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--surface);
+    text-align: center;
+}
+
+.stat-card strong {
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 42px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.stat-card span {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.filter {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    padding: 12px 16px;
+}
+
+.filter.active {
+    color: var(--primary);
+    border-bottom: 2px solid var(--gold);
+}
+
+#galleryStatus {
+    text-align: center;
+    color: var(--muted);
+    padding: 12px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.memory-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.media-wrapper {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: #e8e0d5;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+}
+
+.media-wrapper img,
+.media-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.media-wrapper:hover img {
+    transform: scale(1.04);
+}
+
+.media-placeholder {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    color: var(--primary);
+}
+
+.video-label {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 11px;
+}
+
+.memory-info {
+    padding: 13px;
+    overflow-wrap: anywhere;
+}
+
+.memory-info p {
+    margin: 0 0 6px;
+}
+
+.memory-date {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.download-button {
+    margin-top: 10px;
+    border: 0;
+    background: transparent;
+    color: var(--primary);
+    font-size: 11px;
+    padding: 5px 0;
+}
+
+.lightbox {
+    border: none;
+    border-radius: 14px;
+    padding: 45px 20px 20px;
+    background: #24211e;
+    color: white;
+    text-align: center;
+    max-width: 94vw;
+    max-height: 94vh;
+}
+
+.lightbox::backdrop {
+    background: rgba(20, 17, 14, 0.85);
+}
+
+.lightbox img,
+.lightbox video {
+    display: block;
+    max-width: 85vw;
+    max-height: 72vh;
+    object-fit: contain;
+    margin: auto;
+}
+
+.close-button {
+    position: absolute;
+    top: 5px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 32px;
+}
+
+footer {
+    text-align: center;
+    padding: 45px 15px 20px;
+    color: var(--gold);
+}
+
+footer p {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+footer span {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+}
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .statistics {
+        gap: 7px;
+    }
+
+    .stat-card strong {
+        font-size: 34px;
+    }
+
+    .stat-card span {
+        font-size: 9px;
+    }
+
+    .brand {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .login-card {
+        padding: 30px 22px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .filter {
+        padding: 12px 10px;
+        font-size: 11px;
+    }
+
+    .album-header {
+        padding-top: 35px;
+    }
+
+}

@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Milica i Nikola | Luchaa Memories</title>
+
+    <meta name="description" content="Podijelite najljepše uspomene sa vjenčanja Milice i Nikole.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="wedding-page">
+
+        <header class="hero">
+
+            <a href="https://luchaa.me" class="brand">
+                LUCHAA
+                <span>MEMORIES</span>
+            </a>
+
+            <div class="pearl-divider" aria-hidden="true">
+                <span></span>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <span></span>
+            </div>
+
+            <p class="eyebrow">Proslavimo ljubav</p>
+
+            <h1>Milica <em>i</em> Nikola</h1>
+
+            <p class="wedding-date">17. januar 2027.</p>
+
+            <div class="heart">♡</div>
+
+            <h2>Naš dan, vašim očima.</h2>
+
+            <p class="quote">
+                Najljepše uspomene su one koje dijelimo.
+            </p>
+
+            <p class="intro">
+                Pomozite nam da sačuvamo svaki osmijeh,
+                zagrljaj i trenutak našeg posebnog dana.
+                Podijelite sa nama fotografije i snimke
+                koje ste zabilježili.
+            </p>
+
+        </header>
+
+        <section class="upload-card">
+
+            <form id="uploadForm">
+
+                <div class="form-group">
+
+                    <label for="guestName">
+                        Vaše ime <span>(opciono)</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="guestName"
+                        name="guestName"
+                        placeholder="Unesite vaše ime"
+                        maxlength="100"
+                        autocomplete="name"
+                    >
+
+                </div>
+
+                <label class="upload-zone" for="mediaFiles">
+
+                    <svg class="camera-icon"
+                         width="44"
+                         height="44"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.2"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+
+                        <path d="M4 6h4l2-3h4l2 3h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>
+                        <circle cx="12" cy="13" r="4"/>
+
+                    </svg>
+
+                    <strong>Dodajte svoje uspomene</strong>
+
+                    <span class="upload-description">
+                        Fotografije i video-snimci
+                    </span>
+
+                    <span class="choose-button">
+                        + Izaberi iz galerije
+                    </span>
+
+                    <input
+                        type="file"
+                        id="mediaFiles"
+                        name="mediaFiles"
+                        accept="image/*,video/*"
+                        multiple
+                        required
+                    >
+
+                </label>
+
+                <div id="filePreview" class="file-preview"></div>
+
+                <button type="submit" class="submit-button">
+                    Podijeli uspomene ♡
+                </button>
+
+                <p id="uploadStatus" role="status"></p>
+
+                <p class="privacy-note">
+                    Vaše uspomene biće dostupne mladencima
+                    i ovlašćenim administratorima.
+                </p>
+
+            </form>
+
+        </section>
+
+        <footer>
+
+            <p class="thank-you">
+                Hvala što ste dio naše ljubavne priče.
+            </p>
+
+            <div class="footer-divider"></div>
+
+            <p class="powered-by">Powered by Luchaa</p>
+
+            <a
+                href="https://www.instagram.com/luchaa.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="instagram"
+            >
+                @luchaa.me
+            </a>
+
+            <p class="footer-message">
+                Stvoreno s ljubavlju, za uspomene koje traju.
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+
+    <script src="supabase.js" defer></script>
+
+    <script src="upload.js" defer></script>
+</body>
+</html>
+
+    
